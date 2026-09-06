@@ -3,7 +3,7 @@
 ## Overview
 - **Client**: 24CHCH
 - **Type**: Static multi-page website
-- **Status**: Post-event updates (event was March 27-28, 2026)
+- **Status**: Pre-event build for 24CHCH27 (5-6 March 2027)
 - **URL**: https://24chch.nz
 
 ## Playbooks In Use
@@ -45,12 +45,23 @@ Brain location: `D:/Sidequest Digital/Dev Projects/Brain/`
 - 2026 films page created with results, homepage updated for post-event
 - Nav/footer updated across all pages for post-event state
 - All special award videos now have embeds (PLANETSOCKSFILMS added for Tea Leaves)
+- Homepage + screening page rolled over to 2027; all signup form links revoked
 
 ## Next Steps
-- [ ] Add remaining films as teams submit YouTube links (5 teams still pending: D&M Productions, Mad Scientists, Team Evil Team Productions, The Goon Squad, Breadsticks)
-- [ ] Update site for 2027 event when dates are confirmed
+- [ ] Roll remaining pages over to 2027 (about, rules, advice, handin still reference 2026 dates/details)
+- [ ] Re-enable signups when the 2027 Google Form is ready (replace .cta-disabled spans with live CTA buttons)
+- [ ] Confirm screening venue, then update screening.html WHERE + ticket pricing/link
+- ~~Add remaining 2026 films~~ closed off 2026-09-06 - 5 teams never submitted
 
 ## Session Log
+### 2026-09-06
+- Closed off 2026 film chasing (5 teams never submitted, not pursuing)
+- Homepage: title -> 24CHCH27, added "Save The Date 5-6 MARCH 2027", removed Otautahi badge, 48Hours CTA, both Watch 2026 Films buttons
+- Screening: WHEN -> 7pm Sat 6 March 2027, WHERE -> To Be Confirmed, removed BUY TICKETS button + tickets FAQ (dead 24chch26 Little Andromeda link)
+- Revoked every Google Form signup link sitewide - 6 CTA buttons now read "SIGNUPS FOR 2027 COMING SOON" (disabled spans), 7 footer Register links -> plain text
+- Added .cta-disabled + .footer-muted to styles.css; reworded about.html signup FAQ
+- Committed .gitignore (was untracked)
+
 ### 2026-06-01
 - Added "Sex Cops: The Elite Branch of the Super Police" by NO FAT CHICKS (FqvEaODslhs) to 2026 films grid
 - 5 teams still pending video submissions
