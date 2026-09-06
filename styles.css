@@ -445,6 +445,21 @@ strong {
     transform: translateX(5px);
 }
 
+/* Disabled CTA — signups not yet open */
+.cta-button.cta-disabled {
+    background: rgba(255,255,255,0.08);
+    border: 2px dashed rgba(255,255,255,0.3);
+    color: rgba(255,255,255,0.75);
+    box-shadow: none;
+    cursor: default;
+}
+
+.cta-button.cta-disabled:hover {
+    transform: none;
+    box-shadow: none;
+    color: rgba(255,255,255,0.75);
+}
+
 .cta-button.cta-secondary {
     background: transparent;
     border: 2px solid var(--color-accent);
@@ -1827,6 +1842,12 @@ strong {
     color: rgba(255,255,255,0.7);
     font-size: 0.95rem;
     transition: color var(--transition-fast);
+}
+
+.footer-col ul .footer-muted {
+    color: rgba(255,255,255,0.4);
+    font-size: 0.95rem;
+    font-style: italic;
 }
 
 .footer-col ul a:hover {
