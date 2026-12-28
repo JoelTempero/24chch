@@ -16,3 +16,10 @@ SITE/site.zip
 [Pp][Rr][Nn]
 [Aa][Uu][Xx]
 # .env is intentionally NOT ignored (disaster recovery)
+
+# Never publish: GitHub Pages serves every tracked file
+*.csv
+*.xlsx
+CLAUDE.md
+.claude/
+24CHCH-original files/
